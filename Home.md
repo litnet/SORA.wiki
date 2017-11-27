@@ -15,7 +15,7 @@ Currently, the project is at a very early development stage, with only the offlo
 
 ## Documentation
 
-[Working principles](https://github.com/n-kremeris/SORA/wiki/Topology-and-working-principles)  
+[How it all works](https://github.com/n-kremeris/SORA/wiki/How-it-all-works)  
 [Proof of concept setup and demonstration]()  
 
 ## Software used in the current implementation
