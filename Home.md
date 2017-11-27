@@ -10,13 +10,13 @@ This project aims to create a platform for software based internet router accele
 The main idea of this project is to use free and open source routing software, such as **BIRD** or **Quagga** on a whitebox x86 server, paired with **OpenFlow** capable hardware. Using **Sflow-RT** statistics software, it is possible to find the most active routes, and then push flow rules to the switching hardware. This allows to offload a huge part of the 
 load on the software router.
 
+## Current status
+Currently, the project is at a very early development stage, with only the offloading part tested and proven to work on a very small scale. IPv4 only.
+
 ## Documentation
 
-[Goals]()  
-[Topology diagrams and working principle](https://gitlab.com/N0rbertas/openflow-router-acceleration/wikis/topology-diagrams-and-working-principle)  
-[What needs to be done]()  
-[Software router offload test]()  
-
+[Working principles](https://gitlab.com/N0rbertas/openflow-router-acceleration/wikis/topology-diagrams-and-working-principle)  
+[Proof of concept setup and demonstration]()  
 
 ## Software used in the current implementation
 
@@ -30,10 +30,6 @@ Used to get most active routes from BGP (top prefixes).
 
 #### BIRD routing daemon
 [BIRD](http://bird.network.cz/)
-
-
-## Current status
- Currently, the project is at a very early development stage, with only the offloading part tested and proven to work on a very small scale. IPv4 only.
 
 
 ## About similar projects
