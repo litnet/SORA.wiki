@@ -18,7 +18,7 @@ The flow of packets starts generating Sflow statistics (src port, dst port, src 
 Secondly, after a select sample time, Sflow statistics are processed, and corresponding OpenFlow rules are created to offload the most popular routes/flows to the OpenFlow switch. This is illustrated in figure 3.
 
 *Figure 3: route offloading diagram*  
-![image](https://github.com/n-kremeris/SORA/blob/master/documentation/dia_topology_detailed.png?raw=true)
+![image](https://github.com/n-kremeris/SORA/blob/master/documentation/dia_offloading.png?raw=true)
 
 
 #### Time 1..N
