@@ -1,5 +1,4 @@
-# SORA
-## Software router acceleration using OpenFlow capable switching hardware
+# Software router acceleration using OpenFlow capable switching hardware
 
 
 ## Brief overview
