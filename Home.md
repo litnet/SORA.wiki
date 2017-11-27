@@ -1,6 +1,6 @@
-Welcome to the SORA wiki!
+# SORA
+## Software router acceleration using OpenFlow capable switching hardware
 
-# Software router acceleration using OpenFlow capable switching hardware
 
 ## Brief overview
 This project aims to create a platform for software based internet router acceleration using **OpenFlow** hardware. The platform aims to integrate internet routing services to existing **SDN** networks and to offer great scalability and modularity, all while also possibly creating a cheaper alternative to commercial internet routers.
