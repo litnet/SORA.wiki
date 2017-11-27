@@ -1,5 +1,5 @@
 *Figure 1: simplified topology*  
-![topo](/uploads/951d3fa22166a707a02dbd65476d5a8a/topo.png)
+![topo][[https://github.com/n-kremeris/SORA/blob/master/documentation/dia_topology.png?raw=true|alt=topo_simple]]
 
 *Figure 2: detailed topology diagram*  
 ![topo_detailed](/uploads/03c65f00a46db2c2aaa7da7882d80af8/topo_detailed.png)
