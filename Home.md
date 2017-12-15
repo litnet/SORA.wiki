@@ -1,4 +1,7 @@
-# Software router acceleration using OpenFlow capable switching hardware
+
+![SORA logo, Copyright Norbertas Kremeris 2017](https://github.com/n-kremeris/SORA/blob/master/documentation/SORA.png?raw=true)
+
+## SORA - SOftware Router Acceleration using OpenFlow capable switching hardware
 
 
 ## Brief overview
