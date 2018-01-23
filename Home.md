@@ -36,11 +36,14 @@ Used to get most active routes from BGP (top prefixes).
 
 #### Proof of concept setup
 
-wip->[Proof of concept demonstration]() 
+[Proof of concept demonstration]() 
 
-wip->[Detailed topology]()
+[Detailed topology]()
+
 [Software Router configuration (BIRD routing daemon vm) ](https://github.com/litnet/SORA/wiki/Software-router-VM-configuration)  
-wip->[Host machine configuration (Sflow-RT, interfaces)](https://github.com/litnet/SORA/wiki/Host-machine-configuration)  
+
+[Host machine configuration (Sflow-RT, interfaces)](https://github.com/litnet/SORA/wiki/Host-machine-configuration)  
+
 [Switch configuration](https://github.com/litnet/SORA/wiki/Switch-configuration) 
 
 
