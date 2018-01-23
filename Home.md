@@ -21,7 +21,12 @@ Currently, the project is at a very early development stage, with only the offlo
 ### Documentation
 
 [How it all works](https://github.com/n-kremeris/SORA/wiki/How-it-all-works)  
-[Proof of concept setup and demonstration]()  
+
+#### Proof of concept setup
+
+[Proof of concept demonstration]() 
+
+[Software Router configuration (BIRD daemon vm) ](https://github.com/litnet/SORA/wiki/Software-router-VM-configuration)  
 
 ### Software used in the current implementation
 
