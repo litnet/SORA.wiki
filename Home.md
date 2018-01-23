@@ -3,7 +3,6 @@
 
 
 
-
 ## SORA - SOftware Router Acceleration using OpenFlow capable switching hardware
 
 
@@ -18,16 +17,6 @@ load on the software router.
 ### Current status
 Currently, the project is at a very early development stage, with only the offloading part tested and proven to work on a very small scale. IPv4 only.
 
-### Documentation
-
-[How it all works](https://github.com/n-kremeris/SORA/wiki/How-it-all-works)  
-
-#### Proof of concept setup
-
-[Proof of concept demonstration]() 
-
-[Software Router configuration (BIRD daemon vm) ](https://github.com/litnet/SORA/wiki/Software-router-VM-configuration)  
-
 ### Software used in the current implementation
 
 #### sFlow-RT
@@ -40,6 +29,21 @@ Used to get most active routes from BGP (top prefixes).
 
 #### BIRD routing daemon
 [BIRD](http://bird.network.cz/)
+
+### Documentation
+
+[How it all works](https://github.com/n-kremeris/SORA/wiki/How-it-all-works)  
+
+#### Proof of concept setup
+
+wip->[Proof of concept demonstration]() 
+
+wip->[Detailed topology]()
+[Software Router configuration (BIRD routing daemon vm) ](https://github.com/litnet/SORA/wiki/Software-router-VM-configuration)  
+wip->[Host machine configuration (Sflow-RT, interfaces)](https://github.com/litnet/SORA/wiki/Host-machine-configuration)  
+[Switch configuration](https://github.com/litnet/SORA/wiki/Switch-configuration) 
+
+
 
 
 ### About similar projects
