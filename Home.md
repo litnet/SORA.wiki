@@ -38,7 +38,7 @@ Used to get most active routes from BGP (top prefixes).
 
 [Proof of concept demonstration]() 
 
-[Detailed topology]()
+Detailed Proof of Concept topology:[PNG](https://github.com/litnet/SORA/blob/master/documentation/full_topo.png)  [SVG](https://github.com/litnet/SORA/blob/master/documentation/full_topo.svg)
 
 [Software Router configuration (BIRD routing daemon vm) ](https://github.com/litnet/SORA/wiki/Software-router-VM-configuration)  
 
