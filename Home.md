@@ -18,7 +18,6 @@ load on the software router.
 ### Current status
 Currently, the project is at a very early development stage, with only the offloading part tested and proven to work on a very small scale. IPv4 only.
 
-
 ### Software used in the current implementation
 
 #### sFlow-RT
@@ -32,16 +31,11 @@ Used to get most active routes from BGP (top prefixes).
 #### BIRD routing daemon
 [BIRD](http://bird.network.cz/)
 
-
-
-
-
+<br/>
 
 ### Documentation
 
 [How it all works](https://github.com/n-kremeris/SORA/wiki/How-it-all-works)  
-
-
 
 #### Proof of concept setup
 
@@ -63,10 +57,7 @@ Detailed Proof of Concept topology:[PNG](https://github.com/litnet/SORA/blob/mas
 
 [BGP route generation for testing](https://github.com/litnet/SORA/wiki/BGP-route-generation-for-testing)
 
-
-
-
-
+<br/>
 
 ### About similar projects
 
