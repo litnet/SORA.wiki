@@ -6,6 +6,7 @@ Below is a list of used ports that may need to be allowed through the firewall:
 **179**   BGP (between host PC and BGP route generator VM using [bgpsimple](https://github.com/litnet/SORA/wiki/BGP-route-generation-for-testing)
 
 **6633**   OpenFlow (between host PC and switch)
+
 **6343**   SFlow (between host PC and switch)
 
 **8008**   Sflow-RT software (monitoring webpage on localhost:8008 on host machine)
