@@ -5,4 +5,4 @@ Default configuration is used. Ryu is included in the project sources. Needs ofc
 $ ryu-manager ofctl,ofctl_rest
 ```
 
-Ryu runs on localhost port 8080
+Ryu runs on the host machine, port 8080
