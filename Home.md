@@ -1,5 +1,5 @@
 
-![SORA logo, Copyright Norbertas Kremeris 2017](https://github.com/n-kremeris/SORA/blob/master/documentation/SORA.png?raw=true)
+![SORA logo, Copyright Norbertas Kremeris 2017](https://github.com/litnet/SORA/blob/master/documentation/SORA2.png?raw=true)
 
 
 
