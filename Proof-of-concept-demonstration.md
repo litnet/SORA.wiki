@@ -2,9 +2,13 @@ The Proof of Concept is tested by using a mirrored copy of real upstream traffic
 
 
 Fig.1 - traffic load on the software router
+
+
 ![software_router_load](https://github.com/litnet/SORA/blob/master/documentation/software_router_load.png?raw=true)
 
 Fig.2 - traffic load on the hp2920 switch
+
+
 ![switch_load](https://github.com/litnet/SORA/blob/master/documentation/switch_load.png?raw=true)
 
 
