@@ -8,7 +8,7 @@ net.ipv4.ip_forward = 1`
 
 [/etc/network/interfaces configuration](https://github.com/litnet/SORA/blob/master/documentation/routerVM_interfaces)
 
-##BIRD Routing daemon:
+#### BIRD Routing daemon:
 
 full configuration example:
 [/etc/bird/bird.conf](https://github.com/litnet/SORA/blob/master/documentation/routerVM_bird.conf)
