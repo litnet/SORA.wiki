@@ -1,6 +1,9 @@
 The current proof of concept uses a Debian GNU/Linux virtual machine together with the BIRD routing daemon.
 Please refer to the [topology diagram](https://github.com/litnet/SORA/blob/master/documentation/full_topo.png) when configuring networking.
 
+Passwordless SSH from the [host machine](https://github.com/litnet/SORA/wiki/Host-machine-configuration) to the [software router VM](https://github.com/litnet/SORA/wiki/Software-router-VM-configuration) must be configured. Please use `ssh-keygen` to generate an RSA key and then `ssh-copy-id` to copy credentials over to the virtual machine. Port 22 must be open on the virtual machine to allow SSH.
+
+
 IPv4 packet forwarding must be enabled:
 
 `/etc/sysctl.conf:
