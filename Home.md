@@ -36,7 +36,7 @@ Used to get most active routes from BGP (top prefixes).
 
 #### Proof of concept setup
 
-[Proof of concept demonstration]() 
+[Proof of concept demonstration](https://github.com/litnet/SORA/wiki/Proof-of-concept-demonstration) 
 
 Detailed Proof of Concept topology:[PNG](https://github.com/litnet/SORA/blob/master/documentation/full_topo.png)  [SVG](https://github.com/litnet/SORA/blob/master/documentation/full_topo.svg)
 
@@ -46,6 +46,7 @@ Detailed Proof of Concept topology:[PNG](https://github.com/litnet/SORA/blob/mas
 
 [Switch configuration](https://github.com/litnet/SORA/wiki/Switch-configuration) 
 
+[BGP route generation for testing](https://github.com/litnet/SORA/wiki/BGP-route-generation-for-testing)
 
 
 
